@@ -1,0 +1,2 @@
+biblioteca.aplicacao.UsuarioService
+biblioteca.aplicacao.UsuarioService$1
